@@ -1,0 +1,28 @@
+.wrap {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+}
+
+.panel {
+  max-width: 36rem;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  color: #2e844a;
+  font-weight: 700;
+}
+
+.title {
+  margin: 0.25rem 0 0.75rem;
+  color: #032d60;
+}
+
+.muted {
+  color: #706e6b;
+  font-size: 0.9rem;
+}

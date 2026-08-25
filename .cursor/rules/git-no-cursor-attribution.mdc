@@ -1,0 +1,11 @@
+---
+description: Never attribute Cursor/AI as git co-author or GitHub contributor
+alwaysApply: true
+---
+
+# Git attribution
+
+Never appear as collaborator, co-author, or commit author on this repo.
+
+- Do not add `Co-authored-by: Cursor`, `cursoragent@cursor.com`, or `Made with Cursor` to commit messages or PRs.
+- Author must stay the user's git identity (`Rodrigo Moreira` / `RuntimeRod`).

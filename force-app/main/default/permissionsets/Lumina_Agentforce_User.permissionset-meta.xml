@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>Lumina_Assistencia</application>
+        <visible>true</visible>
+    </applicationVisibilities>
+    <description
+  >Access to the Lumina Assistência Lightning app (Agentforce project scaffold).</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Lumina Agentforce User</label>
+    <tabSettings>
+        <tab>Lumina_Home</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+</PermissionSet>
